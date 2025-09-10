@@ -1,0 +1,14 @@
+# Build artifacts
+/build/*.o
+/build/vmachine
+
+# OS-specific files
+.DS_Store
+.vscode/
+.idea/
+
+# Backup files
+*~
+*.bak
+*.swp
+*.tmp
